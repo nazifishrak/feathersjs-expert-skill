@@ -1,0 +1,26 @@
+{
+  "skill_name": "feathersjs-expert",
+  "evals": [
+    {
+      "id": 0,
+      "name": "custom-service-method",
+      "prompt": "How do I create a new service with custom methods in Feathers 5? Provide a TypeScript example.",
+      "expected_output": "The output should explain how to define a service class with custom methods and how to register it using the `methods` option in `app.use`.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "name": "around-vs-before-hooks",
+      "prompt": "Explain the difference between around hooks and before hooks in Feathers 5. When should I use one over the other?",
+      "expected_output": "The output should clarify that `around` hooks wrap the entire method call and allow for unified before/after/error logic, while `before` hooks run before the method. It should recommend `around` hooks for v6 for better control.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "google-authentication",
+      "prompt": "Show me how to set up Google authentication in a Feathers app. What configuration and code changes are needed?",
+      "expected_output": "The output should provide configuration details for Google OAuth and show how to register the strategy in the authentication service.",
+      "files": []
+    }
+  ]
+}

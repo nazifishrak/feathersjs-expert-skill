@@ -1,0 +1,22 @@
+[
+  {"query": "How do I set up a custom service in Feathers 5 to handle file uploads?", "should_trigger": true},
+  {"query": "Explain the difference between around and before hooks in Feathers Six.", "should_trigger": true},
+  {"query": "I need to add GitHub OAuth to my FeathersJS backend. What are the steps?", "should_trigger": true},
+  {"query": "How does app.publish work with channels in Feathers for real-time updates?", "should_trigger": true},
+  {"query": "Show me a TypeScript example of a Feathers resolver for hashing passwords.", "should_trigger": true},
+  {"query": "How do I use the Feathers client with Socket.io in a React application?", "should_trigger": true},
+  {"query": "What's the best way to handle multi-tenancy in a FeathersJS app using hooks?", "should_trigger": true},
+  {"query": "Can you explain how to migrate a Feathers 4 app to Feathers 5?", "should_trigger": true},
+  {"query": "How do I validate incoming data in Feathers 5 using TypeBox schemas?", "should_trigger": true},
+  {"query": "Show me how to use the @feathersjs/koa transport for a REST API.", "should_trigger": true},
+  {"query": "How do I set up a basic Express.js server from scratch?", "should_trigger": false},
+  {"query": "What is the best way to handle real-time updates in a vanilla Node.js app?", "should_trigger": false},
+  {"query": "How do I use Prisma with NestJS for database management?", "should_trigger": false},
+  {"query": "Can you help me debug a React useEffect hook that is infinite looping?", "should_trigger": false},
+  {"query": "Explain how JWT authentication works in general.", "should_trigger": false},
+  {"query": "How do I create a simple CLI tool in Python?", "should_trigger": false},
+  {"query": "What are the core differences between Koa and Express?", "should_trigger": false},
+  {"query": "How do I use Socket.io with a plain Socket.io server (not Feathers)?", "should_trigger": false},
+  {"query": "What is the 'around' hook pattern in general functional programming?", "should_trigger": false},
+  {"query": "How do I center a div using Tailwind CSS?", "should_trigger": false}
+]
